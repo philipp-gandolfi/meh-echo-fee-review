@@ -1,0 +1,487 @@
+[
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-general"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-waived"
+  },
+  {
+    "barrels": "500000",
+    "direction": "ECHO->MEH",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-reverse_general"
+  },
+  {
+    "barrels": "500000",
+    "direction": "ECHO->MEH",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-reverse_waived"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-11",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-late_transfer"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "asserted",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-unknown_mismatch"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "EFP",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-efp_unaccepted"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "EFP",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "waiver_proof_accepted": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "id": "SYNTHETIC-efp_accepted"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "ADP",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "waiver_proof_accepted": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "id": "SYNTHETIC-adp_accepted"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2029-01-01",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-expired"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2028-12-31",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-last_valid_day"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2024-12-01",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-historical_unverified"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {},
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-missing_quality"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {},
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-missing_contract_review"
+  },
+  {
+    "barrels": "500000",
+    "direction": "OTHER->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-unsupported_direction"
+  },
+  {
+    "barrels": "-1",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-negative_barrels"
+  },
+  {
+    "barrels": "NaN",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-nan_barrels"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-13-01",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-invalid_date"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-1",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-invalid_month"
+  },
+  {
+    "barrels": "123.45",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "12.35",
+    "id": "SYNTHETIC-decimal_amount"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "HOU",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": false
+    },
+    "invoice_fee_usd": "-1",
+    "id": "SYNTHETIC-negative_invoice"
+  },
+  {
+    "barrels": "500000",
+    "direction": "MEH->ECHO",
+    "transfer_date": "2026-12-11",
+    "hou_delivery_month": "2026-12",
+    "delivery_route": "GENERAL",
+    "quality_and_transfer_eligibility": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "applicable_terms": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY"
+    },
+    "mismatched_buyer": {
+      "status": "verified",
+      "reference": "SYNTHETIC-REVIEW-ONLY",
+      "value": true
+    },
+    "invoice_fee_usd": "50000.00",
+    "id": "SYNTHETIC-general_route_conflict"
+  }
+]

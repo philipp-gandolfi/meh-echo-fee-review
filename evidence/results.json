@@ -1,0 +1,268 @@
+[
+  {
+    "id": "SYNTHETIC-general",
+    "class": "general",
+    "rate_usd_per_bbl": "0.10",
+    "public_fee_usd": "50000.00",
+    "invoice_difference_usd": "0.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-waived",
+    "class": "waived",
+    "rate_usd_per_bbl": "0.00",
+    "public_fee_usd": "0.00",
+    "invoice_difference_usd": "50000.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-reverse_general",
+    "class": "general",
+    "rate_usd_per_bbl": "0.10",
+    "public_fee_usd": "50000.00",
+    "invoice_difference_usd": "0.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.enterpriseproducts.com/media-library/epd/501fa12f-9ce6-4c8e-90e4-5cfda6c7399b.pdf"
+  },
+  {
+    "id": "SYNTHETIC-reverse_waived",
+    "class": "waived",
+    "rate_usd_per_bbl": "0.00",
+    "public_fee_usd": "0.00",
+    "invoice_difference_usd": "50000.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.enterpriseproducts.com/media-library/epd/501fa12f-9ce6-4c8e-90e4-5cfda6c7399b.pdf"
+  },
+  {
+    "id": "SYNTHETIC-late_transfer",
+    "class": "general",
+    "rate_usd_per_bbl": "0.10",
+    "public_fee_usd": "50000.00",
+    "invoice_difference_usd": "0.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-unknown_mismatch",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "Mismatched-buyer classification requires reviewer evidence."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-efp_unaccepted",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "EFP/ADP waiver proof acceptance requires reviewer evidence."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures",
+    "additional_source": "https://s2.q4cdn.com/154085107/files/doc_news/Enterprise-and-ONEOK-Extend-Terminal-Transfer-Fee-Waiver-for-ICE-Midland-WTI-HOU-Crude-Deliveries-to-the-End-of-2028-2025.pdf"
+  },
+  {
+    "id": "SYNTHETIC-efp_accepted",
+    "class": "waived",
+    "rate_usd_per_bbl": "0.00",
+    "public_fee_usd": "0.00",
+    "invoice_difference_usd": "50000.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures",
+    "additional_source": "https://s2.q4cdn.com/154085107/files/doc_news/Enterprise-and-ONEOK-Extend-Terminal-Transfer-Fee-Waiver-for-ICE-Midland-WTI-HOU-Crude-Deliveries-to-the-End-of-2028-2025.pdf"
+  },
+  {
+    "id": "SYNTHETIC-adp_accepted",
+    "class": "waived",
+    "rate_usd_per_bbl": "0.00",
+    "public_fee_usd": "0.00",
+    "invoice_difference_usd": "50000.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures",
+    "additional_source": "https://s2.q4cdn.com/154085107/files/doc_news/Enterprise-and-ONEOK-Extend-Terminal-Transfer-Fee-Waiver-for-ICE-Midland-WTI-HOU-Crude-Deliveries-to-the-End-of-2028-2025.pdf"
+  },
+  {
+    "id": "SYNTHETIC-expired",
+    "class": "expired_source",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "Recheck rates after the published validity end."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-last_valid_day",
+    "class": "general",
+    "rate_usd_per_bbl": "0.10",
+    "public_fee_usd": "50000.00",
+    "invoice_difference_usd": "0.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-historical_unverified",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "Historical date precedes this card's source coverage."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-missing_quality",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "quality_and_transfer_eligibility requires reviewer verification and a record reference."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-missing_contract_review",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "applicable_terms requires reviewer verification and a record reference."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-unsupported_direction",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "Unsupported direction."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": null
+  },
+  {
+    "id": "SYNTHETIC-negative_barrels",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "invalid_input: Require a positive finite barrel quantity and YYYY-MM delivery month."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern."
+  },
+  {
+    "id": "SYNTHETIC-nan_barrels",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "invalid_input: Require a positive finite barrel quantity and YYYY-MM delivery month."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern."
+  },
+  {
+    "id": "SYNTHETIC-invalid_date",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "invalid_input: month must be in 1..12"
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern."
+  },
+  {
+    "id": "SYNTHETIC-invalid_month",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "invalid_input: Invalid isoformat string: '2026-1-01'"
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern."
+  },
+  {
+    "id": "SYNTHETIC-decimal_amount",
+    "class": "general",
+    "rate_usd_per_bbl": "0.10",
+    "public_fee_usd": "12.35",
+    "invoice_difference_usd": "0.00",
+    "source_checked_on": "2026-12-11",
+    "issues": [],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  },
+  {
+    "id": "SYNTHETIC-negative_invoice",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "invalid_input: Invoice fee must be finite and nonnegative."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern."
+  },
+  {
+    "id": "SYNTHETIC-general_route_conflict",
+    "class": "unverified",
+    "rate_usd_per_bbl": null,
+    "public_fee_usd": null,
+    "invoice_difference_usd": null,
+    "source_checked_on": "2026-12-11",
+    "issues": [
+      "Claimed HOU mismatch conflicts with GENERAL delivery route."
+    ],
+    "scope": "Conditional public-fee calculation; reviewer evidence and contract terms govern.",
+    "source": "https://www.oneok.com/customers/rpco/crude-oil/hou-futures"
+  }
+]
